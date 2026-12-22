@@ -1,52 +1,50 @@
-<p><samp>PORTFOLIO &nbsp; / &nbsp; VOL. 01 &nbsp; ───── &nbsp; SPATIAL DATA ✳ FIELD NOTES</samp></p>
+<p><samp>PORTFOLIO &nbsp; / &nbsp; VOL. 01 &nbsp; ───── &nbsp; AI · DATA · WEB</samp></p>
 
 # Yang Yerim 🌸
 
-### 좁은 골목의 안전을, 공간 데이터로 살펴봅니다.
+### 데이터를 이해하고, 쓸 수 있는 도구로 만듭니다.
 
-부산의 좁은 골목, 소화기는 어디에 있어야 할까요?<br>
-보행로와 계단, 도로폭과 주거건물을 지도에 모아 **현장에서 검토할 후보지 10곳**을 찾았습니다.
+안녕하세요, 양예림입니다.<br>
+Python을 중심으로 데이터를 다루고, AI를 활용한 작은 도구와 웹 화면을 만듭니다.<br>
+언어와 학습, 공간 데이터에 관심을 두고 **아이디어를 실제로 동작하는 결과물로 옮기는 과정**을 기록합니다.
 
-<p><sub>양예림 · @yyeeng</sub><br><sub>Spatial analysis &nbsp; / &nbsp; Public safety &nbsp; / &nbsp; Data visualization</sub><br><sub>Python · QGIS · HTML</sub></p>
-
----
-
-## 우리동네 화재안전 지도
-
-<p>부산 동구 수정제5동의 골목길과 소방시설을 한눈에 살펴보는 GIS 프로젝트입니다.</p>
+<br>
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/yyeeng/sujeong5-fire-safety-map"><img src="https://github.com/yyeeng/sujeong5-fire-safety-map/blob/main/output/previews/busan-dashboard.png?raw=true" alt="부산 동구 화재안전 지도 대시보드" width="100%"></a>
-<p><samp>NO. 01 / DASHBOARD</samp></p>
-<h3>Fire Safety Map</h3>
-<p>골목길과 건물, 소방시설을 함께 살펴보는 우리동네 화재안전 지도.</p>
-<a href="https://github.com/yyeeng/sujeong5-fire-safety-map">View project ↗</a>
+<p><samp>01 / AI & LANGUAGE</samp></p>
+<h3>언어와 학습</h3>
+<p>로컬 LLM을 활용한 도구와<br>학습을 돕는 서비스를 탐구합니다.</p>
+<sub>LLM · Python · EdTech</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/yyeeng/sujeong5-fire-safety-map/blob/main/output/candidates.csv"><img src="https://github.com/yyeeng/sujeong5-fire-safety-map/blob/main/output/previews/busan-locations.png?raw=true" alt="보이는 소화기 설치 검토 후보지 지도" width="100%"></a>
-<p><samp>NO. 02 / LOCATIONS</samp></p>
-<h3>10 Candidate Sites</h3>
-<p>보이는 소화기 설치를 검토할 후보지 10곳. 실제 설치 전 현장 확인이 필요합니다.</p>
-<a href="https://github.com/yyeeng/sujeong5-fire-safety-map/blob/main/output/candidates.csv">Explore locations ↗</a>
+<p><samp>02 / DATA & VISUALS</samp></p>
+<h3>데이터와 시각화</h3>
+<p>데이터를 정리하고 분석해<br>지도와 화면으로 전달합니다.</p>
+<sub>Data analysis · GIS · QGIS</sub>
 </td>
 <td width="33%" valign="top">
-<p><samp>SITE SELECTION / WEIGHTS</samp></p>
-<h2>50% · 30% · 20%</h2>
-<p>🟨 접근 곤란 &nbsp; 🩷 주거 밀집 &nbsp; ◻️ 가시성</p>
-<p><samp>NO. 03 / METHOD</samp></p>
-<h3>Scoring Criteria</h3>
-<p>주민 인터뷰를 토대로 소방차 접근 곤란도 50%, 주거 밀집도 30%, 가시성 대리점수 20%를 적용했습니다.</p>
-<a href="https://github.com/yyeeng/sujeong5-fire-safety-map/blob/main/output/report.md">Read the analysis ↗</a>
+<p><samp>03 / BUILD & EXPLORE</samp></p>
+<h3>작게 만들고 개선하기</h3>
+<p>아이디어를 코드로 구현하고<br>직접 사용하며 다듬어 갑니다.</p>
+<sub>Python · JavaScript · HTML</sub>
 </td>
 </tr>
 </table>
 
-<sub>지도에 표시된 지점은 설치 확정지가 아닌 현장조사 전 검토 중심점입니다.</sub>
+<br>
+
+<p><b>TOOLS</b> &nbsp; <code>Python</code> &nbsp; <code>JavaScript</code> &nbsp; <code>HTML</code> &nbsp; <code>QGIS</code> &nbsp; <code>Git</code></p>
 
 ---
 
-<p><samp>YANG YERIM &nbsp; / &nbsp; SPATIAL DATA & FIELD NOTES</samp></p>
+<p><samp>PROJECT NOTES</samp></p>
 
-[Repositories ↗](https://github.com/yyeeng?tab=repositories) &nbsp; · &nbsp; [Analysis report ↗](https://github.com/yyeeng/sujeong5-fire-safety-map/blob/main/output/report.md)
+[우리동네 화재안전 지도 ↗](https://github.com/yyeeng/sujeong5-fire-safety-map) &nbsp; 부산 동구의 공간 데이터를 활용한 GIS 대시보드
+
+[저장소 둘러보기 ↗](https://github.com/yyeeng?tab=repositories)
+
+---
+
+<sub>YANG YERIM &nbsp; / &nbsp; @yyeeng &nbsp; / &nbsp; Learn. Build. Refine.</sub>
